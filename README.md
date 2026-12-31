@@ -64,5 +64,126 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Simplesat is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://simplesat.io/
+Simplesat provides customer satisfaction survey software that lets businesses collect CSAT, NPS, and CES feedback across multiple channels such as Zendesk, Gladly, Gorgias, and over 100 integrations. The platform routes feedback to the right teams automatically, offering quick deployment in a day and helping improve customer experience through actionable insights.
+
+**Areas:** Customer Feedback · Survey Software · CSAT · NPS · CES
+
+## Simplesat on APIs.io
+
+Everything profiled for Simplesat is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/simplesat-io/](https://apis.io/providers/simplesat-io/)** — or go straight to one of the APIs or properties below.
+
+### APIs (2)
+
+- [Simplesat API](https://apis.io/apis/simplesat-io/simplesat-api/) — API reference for Simplesat platform
+- [Simplesat API](https://apis.io/apis/simplesat-io/simplesat-io-api/) — Simplesat API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-30); not the provider's own document.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Simplesat API Rules](https://apis.io/rules/simplesat-io/simplesat-io-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Simplesat Authentication](https://apis.io/security/simplesat-io/simplesat-io-authentication/)
+- [Simplesat Domain Security](https://apis.io/security/simplesat-io/simplesat-io-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Simplesat Plans Pricing](https://apis.io/plans/simplesat-io/simplesat-io-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://simplesat.io/)
+- [Documentation](https://developer.simplesat.io/)
+- [Getting started](https://help.simplesat.io/en/articles/955477-quickstart)
+- [API reference](https://developer.simplesat.io/api)
+- [Pricing](https://www.simplesat.io/pricing)
+- [Sign up](https://app.simplesat.io/signup)
+- [Support](https://help.simplesat.io/en/)
+- [Changelog](https://www.simplesat.io/release-notes)
+- [Blog](https://www.simplesat.io/blog)
+- [Trust centre](https://trust.simplesat.io/)
+- [Terms of service](https://www.simplesat.io/terms)
+- [Privacy policy](https://www.simplesat.io/privacy)
+- [GitHub](https://github.com/simplesat)
+
+## API Evangelist rating
+
+**Kin Score 59.1** — strong · rubric 0.46.0 · scored 2026-12-31
+
+| Facet | Score |
+|---|---|
+| Discoverability | 67.9 |
+| Contract quality | 49.3 |
+| Contract governance | 79.1 |
+| Operational transparency | 33.3 |
+| Developer ergonomics | 53.5 |
+| Access clarity | 65.5 |
+
+**Agent readiness 21.7** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
+| Billing Self Service API | na |
+| Account Automation | na |
+
+**Regulatory alignment 31.1** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/simplesat-io/](https://apis.io/providers/simplesat-io/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Simplesat: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/simplesat-io/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
